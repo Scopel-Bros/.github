@@ -1,0 +1,17 @@
+name: Tarefa
+description: Trabalho interno, sem mudança para quem usa
+type: Task
+body:
+  - type: textarea
+    attributes:
+      label: Objetivo
+      description: O que dá para fazer quando estiver pronto.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: O que fazer
+      value: "- [ ] "
+  - type: textarea
+    attributes:
+      label: Como testar
